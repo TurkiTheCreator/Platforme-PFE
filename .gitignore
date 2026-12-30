@@ -1,0 +1,43 @@
+# Images de VM et ISO (trop lourdes, à partager hors Git)
+*.iso
+*.ova
+*.ovf
+*.vdi
+*.vmdk
+*.qcow2
+*.vbox
+*.vbox-prev
+Snapshots/
+Logs/
+
+# Secrets : ne JAMAIS commiter
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+id_rsa*
+id_ed25519*
+secrets/
+*.kdbx
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Node / dashboard
+node_modules/
+dist/
+build/
+
+# Données locales
+*.log
+*.sqlite3
+pgdata/
+
+# Éditeurs / système
+.idea/
+.vscode/
+.DS_Store

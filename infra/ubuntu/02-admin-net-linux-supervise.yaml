@@ -1,0 +1,10 @@
+# IP fixe de la VM "Linux-Supervise" sur le réseau d'administration du labo (PPC-20).
+# À copier dans la VM en /etc/netplan/01-admin-net.yaml (voir README), puis : sudo netplan apply
+network:
+  version: 2
+  ethernets:
+    enp0s8:          # 2e carte réseau = admin-net (réseau interne VirtualBox)
+      dhcp4: no
+      addresses: [10.10.10.20/24]
+      # Pas de passerelle ici : ce réseau est isolé, sans sortie internet.
+      # enp0s3 (carte NAT, 1ère carte) garde le DHCP pour l'accès internet.

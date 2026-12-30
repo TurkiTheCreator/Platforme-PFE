@@ -1,0 +1,218 @@
+<?xml version="1.0" encoding="UTF-8"?><project name="PFE - Plateforme de cybersécurité hospitalière" company="" webLink="" view-date="2027-01-21" view-index="0" gantt-divider-location="620" resource-divider-location="300" version="3.3.3323" locale="fr_FR">
+    <description><![CDATA[Planning du 2026-11-23 au 2027-03-30, fin fin mars. Tâches non assignées : chaque membre choisit ses tâches depuis GanttProject. Couleurs : bleu = Agent & Monitoring ; violet = Backend & Security Engine ; vert = Dashboard ; orange = Infrastructure & Backup ; rouge = Intégration & Tests ; gris = Documentation ; doré (losange) = Jalon ; bleu foncé = Phase.]]></description>
+    <view zooming-state="default:0" id="gantt-chart">
+        <field id="tpd3" name="Nom" width="255" order="0"/>
+        <field id="tpd4" name="Date de début" width="83" order="1"/>
+        <field id="tpd5" name="Date de fin" width="77" order="2"/>
+        <field id="tpd6" name="Durée" width="35" order="3"/>
+        <field id="tpd8" name="Responsable" width="69" order="4"/>
+        <field id="tpd9" name="Prédécesseurs" width="85" order="5"/>
+        <option id="filter.completedTasks" value="false"/>
+        <option id="filter.dueTodayTasks" value="false"/>
+        <option id="filter.overdueTasks" value="false"/>
+        <option id="filter.inProgressTodayTasks" value="false"/>
+        <option id="color.recent"><![CDATA[#8cb6ce #2e86ab #7b4fa3]]></option>
+    </view>
+    <view id="resource-table">
+        <field id="0" name="Nom" width="197" order="0"/>
+        <field id="1" name="Rôle par défaut" width="99" order="1"/>
+    </view>
+    <!-- -->
+    <calendars>
+        <day-types>
+            <day-type id="0"/>
+            <day-type id="1"/>
+            <default-week id="1" name="default" sun="1" mon="0" tue="0" wed="0" thu="0" fri="0" sat="1"/>
+            <only-show-weekends value="false"/>
+            <overriden-day-types/>
+            <days/>
+        </day-types>
+    </calendars>
+    <tasks empty-milestones="true">
+        <taskproperties>
+            <taskproperty id="tpd0" name="type" type="default" valuetype="icon"/>
+            <taskproperty id="tpd1" name="priority" type="default" valuetype="icon"/>
+            <taskproperty id="tpd2" name="info" type="default" valuetype="icon"/>
+            <taskproperty id="tpd3" name="name" type="default" valuetype="text"/>
+            <taskproperty id="tpd4" name="begindate" type="default" valuetype="date"/>
+            <taskproperty id="tpd5" name="enddate" type="default" valuetype="date"/>
+            <taskproperty id="tpd6" name="duration" type="default" valuetype="int"/>
+            <taskproperty id="tpd7" name="completion" type="default" valuetype="int"/>
+            <taskproperty id="tpd8" name="coordinator" type="default" valuetype="text"/>
+            <taskproperty id="tpd9" name="predecessorsr" type="default" valuetype="text"/>
+        </taskproperties>
+        <task id="0" uid="77f6f2699b6ca56d74df678f71d50c9e" name="Phase 1 : Analyse des besoins et conception" color="#34495e" meeting="false" start="2026-11-23" duration="22" complete="0" thirdDate="2026-11-23" thirdDate-constraint="0" expand="true">
+            <task id="1" uid="d8aa8374f9f84be677505ea6e55b9308" name="Analyse des besoins et cahier des charges" color="#7f8c8d" meeting="false" start="2026-11-23" duration="10" complete="0" thirdDate="2026-11-23" thirdDate-constraint="0" expand="true">
+                <depend id="2" type="2" difference="0" hardness="Strong"/>
+            </task>
+            <task id="2" uid="87924533faa607ee10a79f47bdbcd1c5" name="Architecture, données et API" color="#7b4fa3" meeting="false" start="2026-12-07" duration="8" complete="0" thirdDate="2026-12-07" thirdDate-constraint="0" expand="true">
+                <depend id="3" type="2" difference="0" hardness="Strong"/>
+                <depend id="4" type="2" difference="0" hardness="Strong"/>
+                <depend id="6" type="2" difference="0" hardness="Strong"/>
+                <depend id="12" type="2" difference="0" hardness="Strong"/>
+                <depend id="18" type="2" difference="0" hardness="Strong"/>
+                <depend id="43" type="2" difference="0" hardness="Strong"/>
+            </task>
+            <task id="3" uid="d33037b12686632b849a1404f8f1a5de" name="Maquettes UI et conception sécurité" color="#2fa66a" meeting="false" start="2026-12-17" duration="4" complete="0" thirdDate="2026-12-17" thirdDate-constraint="0" expand="true">
+                <depend id="4" type="2" difference="0" hardness="Strong"/>
+                <depend id="25" type="2" difference="0" hardness="Strong"/>
+            </task>
+            <task id="4" uid="7211e52def6b70b0214a0550140181c0" name="J1 : CDC et architecture validés" color="#d4a017" meeting="true" start="2026-12-23" duration="0" complete="0" thirdDate="2026-12-23" thirdDate-constraint="0" expand="true">
+                <notes><![CDATA[Cahier des charges validé par l'encadrant ; architecture, modèle de données, API et maquettes approuvés.]]></notes>
+            </task>
+        </task>
+        <task id="5" uid="0698a1554e807e15478b461f4700dad7" name="Phase 2 : Infrastructure et laboratoire" color="#34495e" meeting="false" start="2026-12-17" duration="15" complete="0" thirdDate="2026-12-17" thirdDate-constraint="0" expand="true">
+            <task id="6" uid="37c52eae9cebfc7ec8024a9877c4c800" name="Plan infra et installation Proxmox" color="#e08a1e" meeting="false" start="2026-12-17" duration="5" complete="0" thirdDate="2026-12-17" thirdDate-constraint="0" expand="true">
+                <depend id="7" type="2" difference="0" hardness="Strong"/>
+                <depend id="8" type="2" difference="0" hardness="Strong"/>
+            </task>
+            <task id="7" uid="b2d7d276e0e7d11abd9a10971e022657" name="VM Windows/Linux et réseau segmenté" color="#e08a1e" meeting="false" start="2026-12-24" duration="7" complete="0" thirdDate="2026-12-24" thirdDate-constraint="0" expand="true">
+                <depend id="9" type="2" difference="0" hardness="Strong"/>
+            </task>
+            <task id="8" uid="503d1286b0a5781194c59346369a220e" name="Environnement de développement" color="#e08a1e" meeting="false" start="2026-12-24" duration="3" complete="0" thirdDate="2026-12-24" thirdDate-constraint="0" expand="true">
+                <depend id="10" type="2" difference="0" hardness="Strong"/>
+            </task>
+            <task id="9" uid="c50b461bf751a71472d86f99520e752d" name="Validation de l'infrastructure" color="#e08a1e" meeting="false" start="2027-01-04" duration="3" complete="0" thirdDate="2027-01-04" thirdDate-constraint="0" expand="true">
+                <depend id="10" type="2" difference="0" hardness="Strong"/>
+                <depend id="15" type="2" difference="0" hardness="Strong"/>
+                <depend id="30" type="2" difference="0" hardness="Strong"/>
+            </task>
+            <task id="10" uid="f326efe8017f99447104992f28c501eb" name="J2 : Laboratoire" color="#d4a017" meeting="true" start="2027-01-07" duration="0" complete="0" thirdDate="2027-01-07" thirdDate-constraint="0" expand="true">
+                <notes><![CDATA[VM accessibles, réseau segmenté, zone d'attaque isolée, snapshots de référence disponibles.]]></notes>
+            </task>
+        </task>
+        <task id="11" uid="16929e1b30ef6e27f28fb09bd0d72689" name="Phase 3 : Agent de monitoring et détection" color="#34495e" meeting="false" start="2026-12-17" duration="32" complete="0" thirdDate="2026-12-17" thirdDate-constraint="0" expand="true">
+            <task id="12" uid="10a8e5c6bd224615590f25a691eb4585" name="Agent : socle et communication" color="#2e86ab" meeting="false" start="2026-12-17" duration="10" complete="0" thirdDate="2026-12-17" thirdDate-constraint="0" expand="true">
+                <depend id="13" type="2" difference="0" hardness="Strong"/>
+            </task>
+            <task id="13" uid="943a08c2291032e34ddc60dc946e0cb9" name="Collecte métriques, logs, inventaire" color="#2e86ab" meeting="false" start="2026-12-31" duration="10" complete="0" thirdDate="2026-12-31" thirdDate-constraint="0" expand="true">
+                <depend id="14" type="2" difference="0" hardness="Strong"/>
+                <depend id="15" type="2" difference="0" hardness="Strong"/>
+                <depend id="22" type="2" difference="0" hardness="Strong"/>
+            </task>
+            <task id="14" uid="03af4b18d0896b1b04fd5d3b4c46b977" name="Détection ransomware et comportements" color="#2e86ab" meeting="false" start="2027-01-14" duration="12" complete="0" thirdDate="2027-01-14" thirdDate-constraint="0" expand="true">
+                <depend id="35" type="2" difference="0" hardness="Strong"/>
+            </task>
+            <task id="15" uid="f8fcb7fd99c88b5109845c5fdd2ec173" name="Packaging et tests de l'agent" color="#c0504d" meeting="false" start="2027-01-14" duration="5" complete="0" thirdDate="2027-01-14" thirdDate-constraint="0" expand="true">
+                <depend id="16" type="2" difference="0" hardness="Strong"/>
+            </task>
+            <task id="16" uid="dc23271afc71f1641246a64d507ae30d" name="J3 : Monitoring fonctionnel" color="#d4a017" meeting="true" start="2027-01-21" duration="0" complete="0" thirdDate="2027-01-21" thirdDate-constraint="0" expand="true">
+                <notes><![CDATA[Un agent Windows et un agent Linux remontent métriques et logs ; ils sont visibles dans le dashboard.]]></notes>
+            </task>
+        </task>
+        <task id="17" uid="75f0c5e5942ad5c45db79f5ab7d007d3" name="Phase 4 : Backend &amp; Security Engine" color="#34495e" meeting="false" start="2026-12-17" duration="34" complete="0" thirdDate="2026-12-17" thirdDate-constraint="0" expand="true">
+            <task id="18" uid="5d51bdb6ec59e154e62af83a6a56181c" name="Socle FastAPI, PostgreSQL et sécurité" color="#7b4fa3" meeting="false" start="2026-12-17" duration="12" complete="0" thirdDate="2026-12-17" thirdDate-constraint="0" expand="true">
+                <depend id="19" type="2" difference="0" hardness="Strong"/>
+                <depend id="27" type="2" difference="0" hardness="Strong"/>
+            </task>
+            <task id="19" uid="9fe4e38118804f8f3687ce08740c872e" name="API d'ingestion des données" color="#7b4fa3" meeting="false" start="2027-01-04" duration="7" complete="0" thirdDate="2027-01-04" thirdDate-constraint="0" expand="true">
+                <depend id="16" type="2" difference="0" hardness="Strong"/>
+                <depend id="20" type="2" difference="0" hardness="Strong"/>
+                <depend id="21" type="2" difference="0" hardness="Strong"/>
+                <depend id="22" type="2" difference="0" hardness="Strong"/>
+                <depend id="26" type="2" difference="0" hardness="Strong"/>
+            </task>
+            <task id="20" uid="8a06c2286def19750db4e03488340ee7" name="Moteur de règles et alertes" color="#7b4fa3" meeting="false" start="2027-01-13" duration="12" complete="0" thirdDate="2027-01-13" thirdDate-constraint="0" expand="true">
+                <depend id="23" type="2" difference="0" hardness="Strong"/>
+            </task>
+            <task id="21" uid="f42782f9664667639e7ad2aa007db16c" name="Gestion des vulnérabilités" color="#7b4fa3" meeting="false" start="2027-01-13" duration="8" complete="0" thirdDate="2027-01-13" thirdDate-constraint="0" expand="true">
+                <depend id="23" type="2" difference="0" hardness="Strong"/>
+            </task>
+            <task id="22" uid="cd9da10644913bfc80c4494f0bef975d" name="Hardening et Response Engine" color="#7b4fa3" meeting="false" start="2027-01-14" duration="14" complete="0" thirdDate="2027-01-14" thirdDate-constraint="0" expand="true">
+                <depend id="33" type="2" difference="0" hardness="Strong"/>
+                <depend id="35" type="2" difference="0" hardness="Strong"/>
+                <depend id="44" type="2" difference="0" hardness="Strong"/>
+            </task>
+            <task id="23" uid="60276c61e8db758e20670922a2086afa" name="J4 : Security Engine fonctionnel" color="#d4a017" meeting="true" start="2027-01-29" duration="0" complete="0" thirdDate="2027-01-29" thirdDate-constraint="0" expand="true">
+                <notes><![CDATA[Règles évaluées, alertes générées, CVE corrélées à l'inventaire, RBAC/MFA/audit actifs.]]></notes>
+            </task>
+        </task>
+        <task id="24" uid="1e6494aa87f4db40fe549677e5cd0d99" name="Phase 5 : Dashboard" color="#34495e" meeting="false" start="2026-12-23" duration="27" complete="0" thirdDate="2026-12-23" thirdDate-constraint="0" expand="true">
+            <task id="25" uid="67f62dcbbf4a8b946a57a3c57b4fa7d1" name="Base React, authentification, monitoring" color="#2fa66a" meeting="false" start="2026-12-23" duration="12" complete="0" thirdDate="2026-12-23" thirdDate-constraint="0" expand="true">
+                <depend id="16" type="2" difference="0" hardness="Strong"/>
+                <depend id="26" type="2" difference="0" hardness="Strong"/>
+                <depend id="32" type="2" difference="0" hardness="Strong"/>
+            </task>
+            <task id="26" uid="93f68019dc0720742cc9745865135b2f" name="Vues alertes, CVE, règles et réponse" color="#2fa66a" meeting="false" start="2027-01-13" duration="12" complete="0" thirdDate="2027-01-13" thirdDate-constraint="0" expand="true">
+                <depend id="28" type="2" difference="0" hardness="Strong"/>
+            </task>
+            <task id="27" uid="02078c4551af1da8e0f5aca36169bafe" name="Incident Management" color="#2fa66a" meeting="false" start="2027-01-04" duration="10" complete="0" thirdDate="2027-01-04" thirdDate-constraint="0" expand="true">
+                <depend id="28" type="2" difference="0" hardness="Strong"/>
+            </task>
+            <task id="28" uid="4b0a0e9e8ce9d91ee0b6a40085df992d" name="J5 : Dashboard fonctionnel" color="#d4a017" meeting="true" start="2027-01-29" duration="0" complete="0" thirdDate="2027-01-29" thirdDate-constraint="0" expand="true">
+                <notes><![CDATA[Toutes les vues opérationnelles sur données réelles.]]></notes>
+            </task>
+        </task>
+        <task id="29" uid="0fd043c7b0501b0788a4f59af9a6c981" name="Phase 6 : Backup &amp; Disaster Recovery" color="#34495e" meeting="false" start="2027-01-07" duration="19" complete="0" thirdDate="2027-01-07" thirdDate-constraint="0" expand="true">
+            <task id="30" uid="559522d4918299076eae340d19a48e00" name="Déploiement PBS et jobs de sauvegarde" color="#e08a1e" meeting="false" start="2027-01-07" duration="8" complete="0" thirdDate="2027-01-07" thirdDate-constraint="0" expand="true">
+                <depend id="31" type="2" difference="0" hardness="Strong"/>
+                <depend id="32" type="2" difference="0" hardness="Strong"/>
+            </task>
+            <task id="31" uid="f49d0c1872330b2623ee07fb354e14d6" name="Tests de restauration et PRA" color="#e08a1e" meeting="false" start="2027-01-19" duration="8" complete="0" thirdDate="2027-01-19" thirdDate-constraint="0" expand="true">
+                <depend id="33" type="2" difference="0" hardness="Strong"/>
+            </task>
+            <task id="32" uid="b62a2d8c17d5ab2595a0f2590fbbf45b" name="Intégration PBS au dashboard" color="#7b4fa3" meeting="false" start="2027-01-19" duration="8" complete="0" thirdDate="2027-01-19" thirdDate-constraint="0" expand="true">
+                <depend id="33" type="2" difference="0" hardness="Strong"/>
+            </task>
+            <task id="33" uid="787015d0032bc7dabbf0afa16abec16f" name="J6 : Backup et Response opérationnels" color="#d4a017" meeting="true" start="2027-02-03" duration="0" complete="0" thirdDate="2027-02-03" thirdDate-constraint="0" expand="true">
+                <notes><![CDATA[Sauvegardes restaurées avec succès ; actions de réponse validées en laboratoire.]]></notes>
+            </task>
+        </task>
+        <task id="34" uid="17afd7b0306125e04931ba4b476e69b1" name="Phase 7 : Intégration et tests" color="#34495e" meeting="false" start="2027-02-03" duration="28" complete="0" thirdDate="2027-02-03" thirdDate-constraint="0" expand="true">
+            <task id="35" uid="a79f3e7b62d324dcb93f9fa0d4a98f6e" name="Intégration agent, backend, dashboard" color="#c0504d" meeting="false" start="2027-02-03" duration="8" complete="0" thirdDate="2027-02-03" thirdDate-constraint="0" expand="true">
+                <depend id="36" type="2" difference="0" hardness="Strong"/>
+            </task>
+            <task id="36" uid="a34a6fcae2acdad4402bdd00ec9d8853" name="Chaîne complète et déploiement" color="#c0504d" meeting="false" start="2027-02-15" duration="8" complete="0" thirdDate="2027-02-15" thirdDate-constraint="0" expand="true">
+                <depend id="37" type="2" difference="0" hardness="Strong"/>
+                <depend id="38" type="2" difference="0" hardness="Strong"/>
+                <depend id="39" type="2" difference="0" hardness="Strong"/>
+                <depend id="45" type="2" difference="0" hardness="Strong"/>
+            </task>
+            <task id="37" uid="59aa4ba542f76e2e871c7ef58fc2319c" name="J7 : Intégration complète" color="#d4a017" meeting="true" start="2027-02-25" duration="0" complete="0" thirdDate="2027-02-25" thirdDate-constraint="0" expand="true">
+                <notes><![CDATA[Tous les composants fonctionnent ensemble dans le laboratoire.]]></notes>
+            </task>
+            <task id="38" uid="78743bae3892447db62bfab34b649134" name="Tests end-to-end ransomware" color="#c0504d" meeting="false" start="2027-02-25" duration="6" complete="0" thirdDate="2027-02-25" thirdDate-constraint="0" expand="true">
+                <depend id="40" type="2" difference="0" hardness="Strong"/>
+            </task>
+            <task id="39" uid="39805cf86059015a20b8a19a3b050f03" name="Tests sécurité et performance" color="#c0504d" meeting="false" start="2027-02-25" duration="5" complete="0" thirdDate="2027-02-25" thirdDate-constraint="0" expand="true">
+                <depend id="40" type="2" difference="0" hardness="Strong"/>
+            </task>
+            <task id="40" uid="45a0933911123c765b07528914ebf829" name="Test du PRA et corrections" color="#c0504d" meeting="false" start="2027-03-05" duration="6" complete="0" thirdDate="2027-03-05" thirdDate-constraint="0" expand="true">
+                <depend id="41" type="2" difference="0" hardness="Strong"/>
+                <depend id="46" type="2" difference="0" hardness="Strong"/>
+                <depend id="47" type="2" difference="0" hardness="Strong"/>
+            </task>
+            <task id="41" uid="bfcfe162ba989c410ae5b62c70cbe9ca" name="J8 : Tests terminés" color="#d4a017" meeting="true" start="2027-03-15" duration="0" complete="0" thirdDate="2027-03-15" thirdDate-constraint="0" expand="true">
+                <notes><![CDATA[Scénarios exécutés, anomalies critiques corrigées, résultats consignés.]]></notes>
+            </task>
+        </task>
+        <task id="42" uid="0e67ffdd1f69a8a52f478f677347aff0" name="Phase 8 : Documentation et soutenance" color="#34495e" meeting="false" start="2026-12-17" duration="73" complete="0" thirdDate="2026-12-17" thirdDate-constraint="0" expand="true">
+            <task id="43" uid="b4af3c8cad915af4811c0ee7a4ac8ec5" name="Rapport : contexte et conception" color="#7f8c8d" meeting="false" start="2026-12-17" duration="10" complete="0" thirdDate="2026-12-17" thirdDate-constraint="0" expand="true"/>
+            <task id="44" uid="6612cfb1d78a0fa71ab5b6241b91b119" name="Rapport : réalisation" color="#7f8c8d" meeting="false" start="2027-02-03" duration="10" complete="0" thirdDate="2027-02-03" thirdDate-constraint="0" expand="true"/>
+            <task id="45" uid="db1595185588079aa4c384d27309a7a6" name="Documentation technique et guides" color="#7f8c8d" meeting="false" start="2027-02-25" duration="6" complete="0" thirdDate="2027-02-25" thirdDate-constraint="0" expand="true">
+                <depend id="48" type="2" difference="0" hardness="Strong"/>
+            </task>
+            <task id="46" uid="5f84bbb30ba2296fb6ceab0ce6c4db72" name="Rapport : tests et finalisation" color="#7f8c8d" meeting="false" start="2027-03-15" duration="6" complete="0" thirdDate="2027-03-15" thirdDate-constraint="0" expand="true">
+                <depend id="48" type="2" difference="0" hardness="Strong"/>
+            </task>
+            <task id="47" uid="98b73560dcf742ad5112f975aa24981d" name="Support et démonstration" color="#7f8c8d" meeting="false" start="2027-03-15" duration="6" complete="0" thirdDate="2027-03-15" thirdDate-constraint="0" expand="true">
+                <depend id="48" type="2" difference="0" hardness="Strong"/>
+            </task>
+            <task id="48" uid="7af5e5b6798b7b5074bb59881a8614b0" name="Soutenance blanche et livrables" color="#7f8c8d" meeting="false" start="2027-03-23" duration="5" complete="0" thirdDate="2027-03-23" thirdDate-constraint="0" expand="true">
+                <depend id="49" type="2" difference="0" hardness="Strong"/>
+            </task>
+            <task id="49" uid="888878359d954cd5771707ebca31dec5" name="J9 : Livraison et soutenance prêtes" color="#d4a017" meeting="true" start="2027-03-30" duration="0" complete="0" thirdDate="2027-03-30" thirdDate-constraint="0" expand="true">
+                <notes><![CDATA[Rapport, code, documentation et démonstration livrés ; soutenance répétée.]]></notes>
+            </task>
+        </task>
+    </tasks>
+    <resources>
+        <resource id="0" name="Turki" function="Default:0" contacts="" phone=""/>
+        <resource id="1" name="Martin" function="Default:0" contacts="" phone=""/>
+        <resource id="2" name="Dieuville" function="Default:0" contacts="" phone=""/>
+    </resources>
+    <allocations/>
+    <vacations/>
+    <previous/>
+    <roles roleset-name="Default"/>
+</project>
