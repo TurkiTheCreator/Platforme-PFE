@@ -1,0 +1,4 @@
+server_url: "https://10.10.10.10:8443"
+agent_token: "change-me"
+send_interval_seconds: 30
+log_file: "/var/log/soc-agent/agent.log"
